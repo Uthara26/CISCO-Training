@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# SQLite databases
+*.sqlite3
+*.db
+
+# Node and frontend build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment and IDE files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

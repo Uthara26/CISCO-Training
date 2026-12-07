@@ -1,0 +1,9 @@
+{"path": "/devices", "status_code": 201, "duration_ms": 28.79, "event": "request.completed", "method": "POST", "request_id": "dadcebbfe89f482abcd45bc41166a3e4", "timestamp": "2026-12-07T05:51:16.216841Z"}
+{"event": "request.started", "method": "PATCH", "request_id": "lab-trace-401", "path": "/devices/RTR-TRACE-04/status", "timestamp": "2026-12-07T05:51:16.227040Z"}
+{"device_id": "RTR-TRACE-04", "from_status": "online", "to_status": "offline", "event": "device_status_changed", "method": "PATCH", "request_id": "lab-trace-401", "path": "/devices/RTR-TRACE-04/status", "timestamp": "2026-12-07T05:51:16.230824Z"}
+{"device_id": "RTR-TRACE-04", "event": "offline_alert_created", "method": "PATCH", "request_id": "lab-trace-401", "path": "/devices/RTR-TRACE-04/status", "timestamp": "2026-12-07T05:51:16.232272Z"}
+{"path": "/devices/{device_id}/status", "status_code": 200, "duration_ms": 21.26, "event": "request.completed", "method": "PATCH", "request_id": "lab-trace-401", "timestamp": "2026-12-07T05:51:16.248224Z"}
+{"path": "/devices/{device_id}/status", "status_code": 200, "duration_ms": 3.28, "event": "request.completed", "method": "PATCH", "request_id": "lab-trace-repeat", "timestamp": "2026-12-07T05:51:16.261108Z"}
+{"path": "/alerts", "status_code": 200, "duration_ms": 3.14, "event": "request.completed", "method": "GET", "request_id": "687d015e132a44b9960945d7a5878758", "timestamp": "2026-12-07T05:51:16.274456Z"}
+{"path": "/docs", "status_code": 200, "duration_ms": 0.63, "event": "request.completed", "method": "GET", "request_id": "de5ed6d581c84657adbcbc9007d1764a", "timestamp": "2026-12-07T05:51:42.996020Z"}
+{"path": "/openapi.json", "status_code": 200, "duration_ms": 16.47, "event": "request.completed", "method": "GET", "request_id": "6fcf14c16ad14eb49a670c15b670ce64", "timestamp": "2026-12-07T05:51:43.299547Z"}

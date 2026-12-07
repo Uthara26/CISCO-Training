@@ -1,0 +1,2 @@
+First seed run: Created 4 demo alerts; total demo alerts for DEV-03: 4.
+Second seed run: Created 0 demo alerts; total demo alerts for DEV-03: 4.

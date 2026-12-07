@@ -1,1 +1,1 @@
-{"scripts":{"build":"tsc -b && vite build"},"dependencies":{"vite":"latest","typescript":"latest","react":"latest","react-dom":"latest","@vitejs/plugin-react":"latest"},"devDependencies":{"@types/react":"latest","@types/react-dom":"latest"}}
+{"scripts":{"dev":"vite","build":"tsc -b && vite build","preview":"vite preview"},"dependencies":{"vite":"latest","typescript":"latest","react":"latest","react-dom":"latest","@vitejs/plugin-react":"latest"},"devDependencies":{"@types/react":"latest","@types/react-dom":"latest"}}

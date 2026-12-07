@@ -8,7 +8,7 @@ class Device(Base):
     device_id: Mapped[str] = mapped_column(String(100), primary_key=True)
     name: Mapped[str] = mapped_column(String(200), unique=True)
     device_type: Mapped[str] = mapped_column(String(30))
-    ip_address: Mapped[str] = mapped_column(String(45), unique=True)
+    ip_address: Mapped[str] = mapped_column('ip', String(45), unique=True)
     status: Mapped[str] = mapped_column(String(20), default='online')
     alerts: Mapped[list['Alert']] = relationship(back_populates='device')
 

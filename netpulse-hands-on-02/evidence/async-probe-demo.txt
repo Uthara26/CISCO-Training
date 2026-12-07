@@ -1,0 +1,4 @@
+Sequential results: [{'device_id': 'RTR-DEMO-1', 'reachable': True, 'simulated': True}, {'device_id': 'SW-DEMO-1', 'reachable': True, 'simulated': True}, {'device_id': 'SRV-DEMO-1', 'reachable': True, 'simulated': True}]
+Sequential elapsed: 0.601s
+Concurrent results: [{'device_id': 'RTR-DEMO-1', 'reachable': True, 'simulated': True}, {'device_id': 'SW-DEMO-1', 'reachable': True, 'simulated': True}, {'device_id': 'SRV-DEMO-1', 'reachable': True, 'simulated': True}]
+Concurrent elapsed: 0.200s

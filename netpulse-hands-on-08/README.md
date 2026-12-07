@@ -11,10 +11,12 @@ python -m pip install -r requirements.txt
 python manage.py makemigrations devices
 python manage.py migrate
 python manage.py seed_devices
-python manage.py runserver
+python manage.py runserver 127.0.0.1:8085
 ```
 
 Open `/` for the dashboard, `/devices/` for inventory, and `/admin/` for Django admin. Create an admin account separately with `python manage.py createsuperuser`; this project does not create one automatically.
+
+On a fresh database, the idempotent seed command creates 15 devices: 5 per type, 11 online, 4 offline, across 5 locations. It does not overwrite existing records.
 
 ## MTV structure
 

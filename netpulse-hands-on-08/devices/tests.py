@@ -28,3 +28,6 @@ class DeviceTests(TestCase):
         self.assertEqual(Device.objects.filter(device_type="Router").count(), 5)
         self.assertEqual(Device.objects.filter(device_type="Switch").count(), 5)
         self.assertEqual(Device.objects.filter(device_type="Server").count(), 5)
+        self.assertEqual(Device.objects.filter(status="Online").count(), 11)
+        self.assertEqual(Device.objects.filter(status="Offline").count(), 4)
+        self.assertEqual(Device.objects.values("location").distinct().count(), 5)

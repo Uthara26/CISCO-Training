@@ -1,5 +1,7 @@
 from datetime import datetime, timezone
+import structlog
 from app.repositories.contracts import DeviceRepository
+log=structlog.get_logger()
 class DeviceAlreadyExistsError(Exception): pass
 class DeviceNotFoundError(Exception): pass
 class DeviceService:
@@ -22,7 +24,10 @@ class DeviceService:
         device=self.get(i); previous=device["status"]
         try:
             updated=self.repository.update_status(i,status)
-            if previous=="online" and status=="offline": self.repository.save_alert({"device_id":i,"message":f"Device {i} changed from online to offline","timestamp":datetime.now(timezone.utc)})
+            if previous=="online" and status=="offline":
+                log.info("device_status_changed",device_id=i,from_status=previous,to_status=status)
+                self.repository.save_alert({"device_id":i,"message":f"Device {i} changed from online to offline","timestamp":datetime.now(timezone.utc)})
+                log.info("offline_alert_created",device_id=i)
             if self.session: self.session.commit()
             return updated
         except Exception:

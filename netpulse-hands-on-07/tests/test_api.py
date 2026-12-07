@@ -21,3 +21,10 @@ def test_crud_summary_alert_and_health(client):
     assert len(client.get("/alerts").json())==1; assert client.get("/devices/RTR-1/probe").json()["reachable"]
 def test_duplicate_and_missing(client):
     client.post("/devices",json=payload()); assert client.post("/devices",json=payload()).status_code==409; assert client.get("/devices/nope").status_code==404
+
+def test_analytics_groups_device_status_by_type(client):
+    client.post("/devices",json=payload("RTR-1"))
+    client.post("/devices",json={**payload("RTR-2"),"name":"Router 2","ip_address":"192.0.2.2","status":"offline"})
+    result=client.get("/analytics/devices").json()
+    assert result["counts_by_type_and_status"]["router"]=={"offline":1,"online":1}
+    assert result["total_devices"]==2
